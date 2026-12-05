@@ -37808,7 +37808,7 @@ _.$ti=h},
 ui:function ui(a){var _=this
 _.a=a
 _.b=$
-_.c="https://layatanahi.store"
+_.c="http://127.0.0.1:8000"
 _.e=_.d=null
 _.f="en"
 _.w=_.r=null},
@@ -151237,7 +151237,7 @@ for(;;)switch(s){case 0:o=p.f
 n=o.r
 m=o.b
 m=m==null?null:m.d.a
-p.w.os("https://layatanahi.store",m,o.as,n)
+p.w.os("http://127.0.0.1:8000",m,o.as,n)
 n=p.Q
 n===$&&A.b()
 q=n.w9()
@@ -151284,7 +151284,7 @@ var $async$qH=A.l(function(a,b){if(a===1)return A.m(b,r)
 for(;;)switch(s){case 0:p=$.bQN()
 o=q.gn5().b
 s=2
-return A.d(p.T9(o.a,o.b,"business","https://layatanahi.store"),$async$qH)
+return A.d(p.T9(o.a,o.b,"business","http://127.0.0.1:8000"),$async$qH)
 case 2:return A.n(null,r)}})
 return A.o($async$qH,r)},
 mj(){var s=0,r=A.p(t.H),q,p=this,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0
@@ -151316,15 +151316,15 @@ s=9
 return A.d(p.qv(),$async$mj)
 case 9:i=a2
 if(!p.c){s=1
-break}if(j==null){p.w.bdR("https://layatanahi.store",o,null)
-p.sbO(0,p.f.bg2(m,"https://layatanahi.store",n,!0,i,o,J.aX(l),k.a,B.bV))
+break}if(j==null){p.w.bdR("http://127.0.0.1:8000",o,null)
+p.sbO(0,p.f.bg2(m,"http://127.0.0.1:8000",n,!0,i,o,J.aX(l),k.a,B.bV))
 s=1
 break}s=10
 return A.d(c.x6(j.a),$async$mj)
 case 10:h=a2
 if(h==null)h=j.Q
 g=j.x
-p.w.os("https://layatanahi.store",h,o,g)
+p.w.os("http://127.0.0.1:8000",h,o,g)
 s=11
 return A.d(c.Mx(),$async$mj)
 case 11:f=a2
@@ -151334,7 +151334,7 @@ break
 case 12:c=p.f
 e=J.aX(l)
 d=k.a
-p.sbO(0,c.bg1(k.b,m,g,"https://layatanahi.store",n,i,o,e,d))
+p.sbO(0,c.bg1(k.b,m,g,"http://127.0.0.1:8000",n,i,o,e,d))
 s=14
 return A.d(p.uw(),$async$mj)
 case 14:s=1
@@ -151343,7 +151343,7 @@ case 13:c=p.f
 e=k.a
 p.sbO(0,c.bfR(k.b,m,n,i,o,e))
 s=15
-return A.d(p.Gk("https://layatanahi.store",g),$async$mj)
+return A.d(p.Gk("http://127.0.0.1:8000",g),$async$mj)
 case 15:case 1:return A.n(q,r)}})
 return A.o($async$mj,r)},
 uw(){var s=0,r=A.p(t.H),q,p=2,o=[],n=this,m,l,k,j,i,h,g
@@ -151397,7 +151397,7 @@ Gk(a,b){return this.uz(!1,a,b)},
 brT(a0,a1,a2){var s=0,r=A.p(t.y),q,p=2,o=[],n=this,m,l,k,j,i,h,g,f,e,d,c,b,a
 var $async$uz=A.l(function(a3,a4){if(a3===1){o.push(a4)
 s=p}for(;;)switch(s){case 0:c=B.e.n(a2)
-b="https://layatanahi.store"
+b="http://127.0.0.1:8000"
 if(!a0){g=n.f
 f=g.go&&g.a===B.co}else f=!0
 m=f
@@ -151558,7 +151558,7 @@ return this.bm9(a,b,c)},
 bm9(a,b,c){var s=0,r=A.p(t.H),q=1,p=[],o=this,n,m,l,k,j,i,h,g,f
 var $async$Ez=A.l(function(d,e){if(d===1){p.push(e)
 s=q}for(;;)switch(s){case 0:h="Layatanahi Business Mobile"
-g="https://layatanahi.store"
+g="http://127.0.0.1:8000"
 if(!a){k=o.f
 j=k.go&&k.a===B.co}else j=!0
 n=j
@@ -151598,7 +151598,7 @@ bmc(a,b){var s=0,r=A.p(t.H),q,p=2,o=[],n=this,m,l,k,j,i,h,g,f,e,d,c
 var $async$MM=A.l(function(a0,a1){if(a0===1){o.push(a1)
 s=p}for(;;)switch(s){case 0:g="Layatanahi Business Mobile"
 f=!1
-e="https://layatanahi.store"
+e="http://127.0.0.1:8000"
 d=B.e.n(b)
 if(!a){j=n.f
 i=j.go&&j.a===B.co}else i=!0
@@ -151641,7 +151641,7 @@ bmb(a,b){var s=0,r=A.p(t.H),q,p=2,o=[],n=this,m,l,k,j,i,h,g,f,e,d,c
 var $async$ML=A.l(function(a0,a1){if(a0===1){o.push(a1)
 s=p}for(;;)switch(s){case 0:g="Layatanahi Business Mobile"
 f=!1
-e="https://layatanahi.store"
+e="http://127.0.0.1:8000"
 d=B.e.n(b)
 if(!a){j=n.f
 i=j.go&&j.a===B.co}else i=!0
@@ -151684,7 +151684,7 @@ var $async$wp=A.l(function(a2,a3){if(a2===1){o.push(a3)
 s=p}for(;;)switch(s){case 0:if(!a1){g=n.f
 f=g.go&&g.a===B.co}else f=!0
 m=f
-l="https://layatanahi.store"
+l="http://127.0.0.1:8000"
 n.sbO(0,n.f.yU(!0,m,!0))
 p=4
 g=a0.b
@@ -151801,8 +151801,8 @@ var $async$a1J=A.l(function(h,i){if(h===1)return A.m(i,r)
 for(;;)switch(s){case 0:n=p.f
 n=n.go&&n.a===B.co
 o=p.w
-if(n)o.vQ("https://layatanahi.store")
-else o.vR("https://layatanahi.store",null)
+if(n)o.vQ("http://127.0.0.1:8000")
+else o.vR("http://127.0.0.1:8000",null)
 n=p.Q
 n===$&&A.b()
 s=3
@@ -151818,7 +151818,7 @@ return this.bmg(a)},
 bmg(a){var s=0,r=A.p(t.hJ),q,p=2,o=[],n=this,m,l,k,j,i,h,g,f,e,d
 var $async$MO=A.l(function(b,c){if(b===1){o.push(c)
 s=p}for(;;)switch(s){case 0:f="Layatanahi Business Mobile"
-e="https://layatanahi.store"
+e="http://127.0.0.1:8000"
 if(!a){j=n.f
 i=j.go&&j.a===B.co}else i=!0
 m=i
@@ -151875,8 +151875,8 @@ var $async$ZJ=A.l(function(b,c){if(b===1)return A.m(c,r)
 for(;;)switch(s){case 0:n=p.f
 n=n.go&&n.a===B.co
 o=p.w
-if(n)o.vQ("https://layatanahi.store")
-else o.vR("https://layatanahi.store",null)
+if(n)o.vQ("http://127.0.0.1:8000")
+else o.vR("http://127.0.0.1:8000",null)
 n=p.Q
 n===$&&A.b()
 s=3
@@ -151893,8 +151893,8 @@ var $async$wQ=A.l(function(e,f){if(e===1)return A.m(f,r)
 for(;;)switch(s){case 0:n=p.f
 n=n.go&&n.a===B.co
 o=p.w
-if(n)o.vQ("https://layatanahi.store")
-else o.vR("https://layatanahi.store",null)
+if(n)o.vQ("http://127.0.0.1:8000")
+else o.vR("http://127.0.0.1:8000",null)
 n=p.Q
 n===$&&A.b()
 s=3
@@ -157004,7 +157004,7 @@ $1(a){var s=this.a
 return s.gP().K(0,$.at().gbL(),t.D).wp(a,s.a.d)},
 $S:780}
 A.bck.prototype={
-$0(){var s=B.e.n("https://layatanahi.store"),r=A.aQ("/+$",!0,!1,!1),q=A.cH(s,r,"")+"/company/join"
+$0(){var s=B.e.n("http://127.0.0.1:8000"),r=A.aQ("/+$",!0,!1,!1),q=A.cH(s,r,"")+"/company/join"
 A.oy(new A.mt(q))
 A.aa(this.a,"Copied B2B Onboarding URL: "+q,!1)},
 $S:0}
@@ -213008,7 +213008,7 @@ B.aaL=new A.hD("_InputDecoratorState.prefixIcon")
 B.as=new A.V4(0,"none")
 B.GJ=new A.V4(1,"valid")
 B.GK=new A.V4(2,"invalid")
-B.cku=new A.jm(B.AV,null,B.qm,B.fb,0,"https://layatanahi.store",null,null,!1,null,null,B.y3,"en","gregorian",!0,B.N,B.N,null,null,null,0,!0,!1,B.F6,null,B.F9,!1,null,null)
+B.cku=new A.jm(B.AV,null,B.qm,B.fb,0,"http://127.0.0.1:8000",null,null,!1,null,null,B.y3,"en","gregorian",!0,B.N,B.N,null,null,null,0,!0,!1,B.F6,null,B.F9,!1,null,null)
 B.bMS={"application/x-www-form-urlencoded":0,"multipart/form-data":1,"text/plain":2}
 B.ckv=new A.fD(B.bMS,3,t.fF)
 B.bN6={batch_number:0,manufacturing_date:1,expiry_date:2,expiry_status:3,available_quantity:4,reserved_quantity:5,sellable_quantity:6}
